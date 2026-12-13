@@ -1,0 +1,225 @@
+{
+  "platform": {
+    "qwen_4b": {
+      "macro_f1": 0.92363,
+      "Goods": 0.958,
+      "Realty": 0.907,
+      "Services": 0.869,
+      "Transport": 0.961
+    },
+    "ensemble": {
+      "macro_f1": 0.9314,
+      "Goods": 0.959,
+      "Realty": 0.913,
+      "Services": 0.896,
+      "Transport": 0.958
+    },
+    "final": {
+      "macro_f1": 0.93555,
+      "Goods": 0.961,
+      "Realty": 0.914,
+      "Services": 0.907,
+      "Transport": 0.961
+    }
+  },
+  "platform_source": "Competition results reported by the participant",
+  "local": {
+    "evaluation": "Exact-price extraction F1, equal weight for each category",
+    "full_5_folds": {
+      "bert": {
+        "n": 19808,
+        "macro_extractive_f1": 0.8728564092616486,
+        "Goods": 0.9266269121078559,
+        "Realty": 0.8893854748603351,
+        "Services": 0.7408056042031523,
+        "Transport": 0.9346076458752515
+      },
+      "multitask": {
+        "n": 19808,
+        "macro_extractive_f1": 0.8599742949421335,
+        "Goods": 0.9220338983050848,
+        "Realty": 0.8849624060150376,
+        "Services": 0.7068493150684931,
+        "Transport": 0.9260515603799185
+      },
+      "hard_multitask": {
+        "n": 19808,
+        "macro_extractive_f1": 0.8616008341845994,
+        "Goods": 0.9201975565375617,
+        "Realty": 0.8831653602090332,
+        "Services": 0.7136485280999108,
+        "Transport": 0.9293918918918919
+      },
+      "qwen": {
+        "n": 19808,
+        "macro_extractive_f1": 0.9036068428474874,
+        "Goods": 0.940870018233915,
+        "Realty": 0.9161048689138577,
+        "Services": 0.8075201432408237,
+        "Transport": 0.9499323410013532
+      }
+    },
+    "matched_folds_0_1": {
+      "n": 7924,
+      "bert": {
+        "n": 7924,
+        "macro_extractive_f1": 0.8704467933204509,
+        "Goods": 0.9267660401814647,
+        "Realty": 0.8826291079812206,
+        "Services": 0.7412280701754386,
+        "Transport": 0.9311639549436797
+      },
+      "multitask": {
+        "n": 7924,
+        "macro_extractive_f1": 0.8639883194136073,
+        "Goods": 0.9264801561483409,
+        "Realty": 0.8901515151515151,
+        "Services": 0.7120181405895691,
+        "Transport": 0.9273034657650042
+      },
+      "hard_multitask": {
+        "n": 7924,
+        "macro_extractive_f1": 0.8621018704588546,
+        "Goods": 0.9246753246753247,
+        "Realty": 0.8857412653446648,
+        "Services": 0.7101123595505618,
+        "Transport": 0.9278785322648672
+      },
+      "qwen": {
+        "n": 7924,
+        "macro_extractive_f1": 0.9032782672383554,
+        "Goods": 0.9458577951728636,
+        "Realty": 0.9096045197740112,
+        "Services": 0.8116591928251121,
+        "Transport": 0.9459915611814346
+      },
+      "qwen_8b": {
+        "macro_extractive_f1": 0.905143727,
+        "Goods": 0.9444807,
+        "Realty": 0.901515,
+        "Services": 0.830275,
+        "Transport": 0.944304
+      },
+      "qwen_ensemble": {
+        "macro_extractive_f1": 0.912142,
+        "Goods": 0.952443,
+        "Realty": 0.918868,
+        "Services": 0.829932,
+        "Transport": 0.947324
+      },
+      "final": {
+        "macro_extractive_f1": 0.913176,
+        "Goods": 0.954545,
+        "Realty": 0.920904,
+        "Services": 0.829932,
+        "Transport": 0.947324
+      }
+    },
+    "per_fold": {
+      "0": {
+        "base": {
+          "macro_extractive_f1": 0.910638,
+          "Goods": 0.946684,
+          "Realty": 0.911488,
+          "Services": 0.83871,
+          "Transport": 0.945671
+        },
+        "challenger": {
+          "macro_extractive_f1": 0.911321,
+          "Goods": 0.949416,
+          "Realty": 0.911488,
+          "Services": 0.83871,
+          "Transport": 0.945671
+        }
+      },
+      "1": {
+        "base": {
+          "macro_extractive_f1": 0.913721,
+          "Goods": 0.958225,
+          "Realty": 0.926276,
+          "Services": 0.821429,
+          "Transport": 0.948954
+        },
+        "challenger": {
+          "macro_extractive_f1": 0.915098,
+          "Goods": 0.959688,
+          "Realty": 0.93032,
+          "Services": 0.821429,
+          "Transport": 0.948954
+        }
+      }
+    },
+    "paired_bootstrap": {
+      "delta": 0.0010346220191853883,
+      "ci95": [
+        0.00010546098537292591,
+        0.0021475135016506765
+      ],
+      "reps": 10000,
+      "seed": 2026,
+      "groups": 7905,
+      "categories": {
+        "Goods": {
+          "delta": 0.0021024578027836194,
+          "ci95": [
+            -0.0005707656485657298,
+            0.005313453438398089
+          ],
+          "positive_fraction": 0.9481
+        },
+        "Realty": {
+          "delta": 0.002036030273957934,
+          "ci95": [
+            0.0,
+            0.005204730327291803
+          ],
+          "positive_fraction": 0.8638
+        },
+        "Services": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_fraction": 0.0
+        },
+        "Transport": {
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "positive_fraction": 0.0
+        }
+      }
+    },
+    "heldout_changes": {
+      "changed": 7,
+      "fixed": 6,
+      "lost": 0,
+      "other_wrong_price": 1,
+      "by_category": {
+        "Goods": 5,
+        "Realty": 2
+      }
+    },
+    "validation_diagnostic": {
+      "evaluated": 492,
+      "changed": 2,
+      "fixed": 1,
+      "lost": 0
+    },
+    "test": {
+      "rows": 3349,
+      "prices": 1216,
+      "changed": 8,
+      "changed_by_category": {
+        "Transport": 4,
+        "Services": 1,
+        "Realty": 2,
+        "Goods": 1
+      },
+      "answer_sha256": "e158c8b96ed74f557f890a26b6d02a6d493c0249db620785c1abb78a05cdc87d"
+    }
+  }
+}
